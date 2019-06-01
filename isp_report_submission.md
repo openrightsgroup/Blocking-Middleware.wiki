@@ -1,4 +1,4 @@
 
 # ISP Report workflow
 
-![ISP report flowchart](../images/ISP Report flow.png)
+[[https://github.com/openrightsgroup/Blocking-Middleware/wiki/images/ISP Report flow.png]]

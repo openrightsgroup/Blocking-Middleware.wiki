@@ -1,6 +1,6 @@
 Welcome to the Blocking-Middleware wiki!
 
-[API reference](api.md)
+[API reference](api)
 
 Reference information and design documentation.
 

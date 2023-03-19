@@ -30,6 +30,6 @@ probes are pre-programmed with patterns to identify in tested page responses, gi
 [ISP Report submission process](ISP-Report-submission-process)
 * [Email integration](email-integration)
 
-## Other respositories
+## Other repositories
 
 * https://github.com/openrightsgroup/orgprobe - probe software

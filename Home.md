@@ -21,7 +21,7 @@ probes are pre-programmed with patterns to identify in tested page responses, gi
 
 ## Reference
 
-[API reference](api)
+[API reference](api/index)
 
 [Components](components)
 

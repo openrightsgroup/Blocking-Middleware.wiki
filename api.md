@@ -35,7 +35,6 @@ using the `secret` value.
 
 ```
 GET /1.2/status/url?url=http%3a%2f%2fwww.example.com&date=2010-10-27+11
-%3a00%3a00
 ```
 
 The status/url endpoint requires the URL and date fields to be signed, so

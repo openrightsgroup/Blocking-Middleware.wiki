@@ -53,11 +53,11 @@ GET /1.2/status/url?url=http%3a%2f%2fwww.example.com&date=2010-10-27+11
 
 ## API endpoint reference
 
-* [User registration](api_user)
-* [Probe endpoints](api_probe)
-* [URL submission and results](api_url)
-* [Stats](api_stats)
-* [Category search](api_category)
+* [User registration](api/user)
+* [Probe endpoints](api/probe)
+* [URL submission and results](api/url)
+* [Stats](api/stats)
+* [Category search](api/category)
 * Deprecated functions
     * /request/httpt
     * /response/httpt

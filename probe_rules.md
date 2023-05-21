@@ -9,7 +9,9 @@ Probe rules configuration is shipped as a JSON file from the `config/latest` API
 
 ```shell
 {
-  'rules': [
+  "org-block-rules": "0.2.3",
+  "version": "2023051802",
+  "rules": [
     {
       "isp": "T-Mobile",
       "match": [
@@ -20,7 +22,15 @@ Probe rules configuration is shipped as a JSON file from the `config/latest` API
       ],
       "category": "querystring:list"
     }
-  ]
+  ],
+  "self-test": {
+    "must-allow": [
+      ...
+    ],
+    "must-block" : [
+      ...
+    ]
+  }
 }
 ```
 
@@ -28,6 +38,14 @@ Rulesets are identified by ISP name.  Test cases are matched against each of the
 rules records a positive _blocked_ result.
 
 The rule match mechanism is identified by the prefix on the rule: 
+
+## Org-block-rules
+
+Specifies the version of the config rules format
+
+## Version
+
+Datecode for the latest revision.
 
 ## Match types
 
@@ -53,3 +71,7 @@ Available blocktypes:
 * COPYRIGHT
 * SUSPENSION
 
+## Self-test
+
+The rules format describes a must-allow and must-block list.  During startup, the probe ensures that all of the URLs 
+in the must-allow list are reachable, and all of the URLs in the must-block list must return a _blocked_ result.

@@ -73,7 +73,7 @@ See [probe rules configuration](https://github.com/openrightsgroup/Blocking-Midd
 On the docker host, create /etc/cron.d/blocked and define the following job:
 
 ```
-DOCKERCMD="cd /srv/blocking-middleware && /usr/bin/docker-compose --profile=prod api exec"
+DOCKERCMD=/usr/bin/docker-compose --project-directory /srv/blocking-middleware --profile=prod api exec
 LOGDIR=/var/log/blocking-middleware
 
 */10 * * * * root $DOCKERCMD "php -f backend/requeue.php reported copyright wpplugin" >> $LOGDIR/requeue.log 2>&1

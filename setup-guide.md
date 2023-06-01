@@ -14,12 +14,12 @@ Outline
         * Elasticsearch
         * DynamoDB
         * Postfix integration
+* ISP setup
+    * Probe registration
 * Probes
     * Raspi image
     * Docker container
     * Probe configuration
-* ISP setup
-    * Probe registration
 * Frontend site setup
     * API Credentials
     * Frontend site modules
@@ -80,9 +80,25 @@ LOGDIR=/var/log/blocking-middleware
 
 ```
 
-## Probes
 
 ## ISP Setup
+
+### Probe registration
+
+Set up ISPs in the database using the `backend/create_probe.php` script:
+
+```
+docker-compose --profile=prod exec api php -f backend/create_probe.php \
+    <probe uuid> <secret> <type> <owner email>
+```
+
+* *probe uuid*: a system identifier for the probe (alphanumeric chars only)
+* *secret*: a shared secret to use for probe authentication
+* *type*: "mobile" or "fixed"
+* *owner email*: contact email address used for contacting the host of the probe 
+
+
+## Probes
 
 ## Frontend site setup
 
